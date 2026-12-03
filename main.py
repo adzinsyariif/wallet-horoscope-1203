@@ -1,6 +1,6 @@
 import os
 
-LINE = "Mercury retrogrades into your seed phrase. A coin you sold moons Thursday. You will watch. You will not buy back."
+LINE = "A stranger's wallet will mirror your trades perfectly, one day early. Do not follow. It is also you, poorer."
 
 
 def main():
